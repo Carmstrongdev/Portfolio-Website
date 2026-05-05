@@ -26,17 +26,15 @@ The goal of this project is to demonstrate a strong understanding of modern web 
 ```
 web-dev-foundations-d276/
 │
-├── index.html          # Main landing page with navigation
+├── career goals.html          # Main landing page with navigation
+├── cover-letter.html
+├── resume
 ├── css/
 │   └── styles.css     # Global styles and layout design
-├── js/
-│   └── script.js      # JavaScript interactions and DOM manipulation
-├── pages/
-│   ├── semantic.html  # Semantic HTML and accessibility examples
-│   ├── forms.html     # Form inputs and validation
-│   └── layout.html    # Responsive layout with Flexbox/Grid
-├── assets/
-│   └── images/        # Project images and media
+── images/
+  └── SummerGroomed.jpg
+  └── summer-rose.mp4
+  └── resume(1).jpg
 └── README.md
 ```
 
@@ -48,11 +46,6 @@ web-dev-foundations-d276/
 
 * Uses semantic HTML elements such as `header`, `main`, `section`, and `footer`
 * Organized navigation across multiple pages
-
-### 🔹 Responsive Design
-
-* Built with Flexbox and/or CSS Grid
-* Adapts to different screen sizes
 
 ### 🔹 Forms & Validation
 
